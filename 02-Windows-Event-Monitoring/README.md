@@ -125,6 +125,36 @@ The available SIEM evidence did not establish that the disk was healthy. Further
 - Operational issues should be distinguished from security incidents.
 - Escalation decisions should be supported by evidence.
 
+- ## Supporting Evidence
+
+### 1. Windows Event Monitoring
+
+Wazuh dashboard showing 948 alerts from my Windows 11 endpoint over seven days.
+
+![Windows Event Monitoring](screenshots/01-windows-event-monitoring.png)
+
+### 2. Windows Service Configuration Change
+
+Event ID 7040 showing the Windows Modules Installer service changing from automatic to demand start.
+
+![Windows Service Change](screenshots/02-windows-service-change.png)
+
+### 3. Windows Application Error
+
+Event ID 264 showing a disk optimisation error on the C: drive.
+
+![Windows Application Error](screenshots/03-windows-application-error.webp)
+
+### 4. Historical Event Correlation
+
+A seven-day search identified one matching Windows Defrag alert.
+
+![Historical Event Correlation](screenshots/4-event-correlation.png)
+
+Sensitive IP addresses and computer hostnames have been redacted where visible.
+
+
+
 ## Conclusion
 
 This project strengthened my understanding of Windows event monitoring and SOC Level 1 investigation workflows.
