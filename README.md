@@ -50,7 +50,7 @@ My goal is to secure a SOC Level 1 Analyst position in the United Kingdom.
 | Project | Description | Lab Status |
 |---|---|---|
 | [01 - Wazuh SIEM Home Lab](./01-Wazuh-SIEM-Home-Lab/README.md) | SIEM deployment and endpoint integration | Completed |
-| 02 - Windows Event Monitoring | Windows event log analysis | Completed |
+|[02 - Windows Event Monitoring](./02-Windows-Event-Monitoring/README.md) | Windows event log analysis | Completed |
 | 03 - Failed Login Investigation | Windows Event ID 4625 investigation | Completed |
 | 04 - File Integrity Monitoring | File changes and SHA-256 verification | Completed |
 | 05 - SSH Attack Investigation | Investigation of genuine suspicious SSH activity | Completed |
